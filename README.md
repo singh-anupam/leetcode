@@ -10,6 +10,7 @@ Data Structure Problem
 | [0011-container-with-most-water](https://github.com/singh-anupam/leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0046-permutations](https://github.com/singh-anupam/leetcode/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/singh-anupam/leetcode/tree/main/0049-group-anagrams/) | Medium |
+| [0056-merge-intervals](https://github.com/singh-anupam/leetcode/tree/main/0056-merge-intervals/) | Medium |
 | [0216-combination-sum-iii](https://github.com/singh-anupam/leetcode/tree/main/0216-combination-sum-iii/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/singh-anupam/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0493-reverse-pairs](https://github.com/singh-anupam/leetcode/tree/main/0493-reverse-pairs/) | Hard |
@@ -46,6 +47,7 @@ Data Structure Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/singh-anupam/leetcode/tree/main/0049-group-anagrams/) | Medium |
+| [0056-merge-intervals](https://github.com/singh-anupam/leetcode/tree/main/0056-merge-intervals/) | Medium |
 | [0767-reorganize-string](https://github.com/singh-anupam/leetcode/tree/main/0767-reorganize-string/) | Medium |
 | [0948-bag-of-tokens](https://github.com/singh-anupam/leetcode/tree/main/0948-bag-of-tokens/) | Medium |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/singh-anupam/leetcode/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
@@ -241,4 +243,8 @@ Data Structure Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0206-reverse-linked-list](https://github.com/singh-anupam/leetcode/tree/main/0206-reverse-linked-list/) | Easy |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0056-merge-intervals](https://github.com/singh-anupam/leetcode/tree/main/0056-merge-intervals/) | Medium |
 <!---LeetCode Topics End-->
