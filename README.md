@@ -6,6 +6,7 @@ Data Structure Problem
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/singh-anupam/leetcode/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/singh-anupam/leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0046-permutations](https://github.com/singh-anupam/leetcode/tree/main/0046-permutations/) | Medium |
 | [0216-combination-sum-iii](https://github.com/singh-anupam/leetcode/tree/main/0216-combination-sum-iii/) | Medium |
@@ -80,6 +81,7 @@ Data Structure Problem
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/singh-anupam/leetcode/tree/main/0001-two-sum/) | Easy |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/singh-anupam/leetcode/tree/main/0395-longest-substring-with-at-least-k-repeating-characters/) | Medium |
 | [0691-stickers-to-spell-word](https://github.com/singh-anupam/leetcode/tree/main/0691-stickers-to-spell-word/) | Hard |
 | [0767-reorganize-string](https://github.com/singh-anupam/leetcode/tree/main/0767-reorganize-string/) | Medium |
