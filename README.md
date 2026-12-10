@@ -63,6 +63,7 @@ Data Structure Problem
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/singh-anupam/leetcode/tree/main/0395-longest-substring-with-at-least-k-repeating-characters/) | Medium |
 | [0691-stickers-to-spell-word](https://github.com/singh-anupam/leetcode/tree/main/0691-stickers-to-spell-word/) | Hard |
 | [0767-reorganize-string](https://github.com/singh-anupam/leetcode/tree/main/0767-reorganize-string/) | Medium |
+| [0981-time-based-key-value-store](https://github.com/singh-anupam/leetcode/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1163-last-substring-in-lexicographical-order](https://github.com/singh-anupam/leetcode/tree/main/1163-last-substring-in-lexicographical-order/) | Hard |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/singh-anupam/leetcode/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1616-split-two-strings-to-make-palindrome](https://github.com/singh-anupam/leetcode/tree/main/1616-split-two-strings-to-make-palindrome/) | Medium |
@@ -71,6 +72,7 @@ Data Structure Problem
 | ------- | ------- |
 | [0493-reverse-pairs](https://github.com/singh-anupam/leetcode/tree/main/0493-reverse-pairs/) | Hard |
 | [0875-koko-eating-bananas](https://github.com/singh-anupam/leetcode/tree/main/0875-koko-eating-bananas/) | Medium |
+| [0981-time-based-key-value-store](https://github.com/singh-anupam/leetcode/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/singh-anupam/leetcode/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [2258-escape-the-spreading-fire](https://github.com/singh-anupam/leetcode/tree/main/2258-escape-the-spreading-fire/) | Hard |
 ## Dynamic Programming
@@ -95,6 +97,7 @@ Data Structure Problem
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/singh-anupam/leetcode/tree/main/0395-longest-substring-with-at-least-k-repeating-characters/) | Medium |
 | [0691-stickers-to-spell-word](https://github.com/singh-anupam/leetcode/tree/main/0691-stickers-to-spell-word/) | Hard |
 | [0767-reorganize-string](https://github.com/singh-anupam/leetcode/tree/main/0767-reorganize-string/) | Medium |
+| [0981-time-based-key-value-store](https://github.com/singh-anupam/leetcode/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/singh-anupam/leetcode/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -254,6 +257,7 @@ Data Structure Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/singh-anupam/leetcode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [0981-time-based-key-value-store](https://github.com/singh-anupam/leetcode/tree/main/0981-time-based-key-value-store/) | Medium |
 ## Randomized
 | Problem Name | Difficulty |
 | ------- | ------- |
