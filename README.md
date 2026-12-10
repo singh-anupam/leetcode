@@ -20,6 +20,7 @@ Data Structure Problem
 | [0864-shortest-path-to-get-all-keys](https://github.com/singh-anupam/leetcode/tree/main/0864-shortest-path-to-get-all-keys/) | Hard |
 | [0875-koko-eating-bananas](https://github.com/singh-anupam/leetcode/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0948-bag-of-tokens](https://github.com/singh-anupam/leetcode/tree/main/0948-bag-of-tokens/) | Medium |
+| [1146-snapshot-array](https://github.com/singh-anupam/leetcode/tree/main/1146-snapshot-array/) | Medium |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/singh-anupam/leetcode/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1306-jump-game-iii](https://github.com/singh-anupam/leetcode/tree/main/1306-jump-game-iii/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/singh-anupam/leetcode/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
@@ -73,6 +74,7 @@ Data Structure Problem
 | [0493-reverse-pairs](https://github.com/singh-anupam/leetcode/tree/main/0493-reverse-pairs/) | Hard |
 | [0875-koko-eating-bananas](https://github.com/singh-anupam/leetcode/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/singh-anupam/leetcode/tree/main/0981-time-based-key-value-store/) | Medium |
+| [1146-snapshot-array](https://github.com/singh-anupam/leetcode/tree/main/1146-snapshot-array/) | Medium |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/singh-anupam/leetcode/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [2258-escape-the-spreading-fire](https://github.com/singh-anupam/leetcode/tree/main/2258-escape-the-spreading-fire/) | Hard |
 ## Dynamic Programming
@@ -98,6 +100,7 @@ Data Structure Problem
 | [0691-stickers-to-spell-word](https://github.com/singh-anupam/leetcode/tree/main/0691-stickers-to-spell-word/) | Hard |
 | [0767-reorganize-string](https://github.com/singh-anupam/leetcode/tree/main/0767-reorganize-string/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/singh-anupam/leetcode/tree/main/0981-time-based-key-value-store/) | Medium |
+| [1146-snapshot-array](https://github.com/singh-anupam/leetcode/tree/main/1146-snapshot-array/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/singh-anupam/leetcode/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -258,8 +261,13 @@ Data Structure Problem
 | ------- | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/singh-anupam/leetcode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/singh-anupam/leetcode/tree/main/0981-time-based-key-value-store/) | Medium |
+| [1146-snapshot-array](https://github.com/singh-anupam/leetcode/tree/main/1146-snapshot-array/) | Medium |
 ## Randomized
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/singh-anupam/leetcode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+## Persistent Data Structure
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1146-snapshot-array](https://github.com/singh-anupam/leetcode/tree/main/1146-snapshot-array/) | Medium |
 <!---LeetCode Topics End-->
