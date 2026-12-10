@@ -13,6 +13,7 @@ Data Structure Problem
 | [0056-merge-intervals](https://github.com/singh-anupam/leetcode/tree/main/0056-merge-intervals/) | Medium |
 | [0216-combination-sum-iii](https://github.com/singh-anupam/leetcode/tree/main/0216-combination-sum-iii/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/singh-anupam/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
+| [0380-insert-delete-getrandom-o1](https://github.com/singh-anupam/leetcode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0493-reverse-pairs](https://github.com/singh-anupam/leetcode/tree/main/0493-reverse-pairs/) | Hard |
 | [0643-maximum-average-subarray-i](https://github.com/singh-anupam/leetcode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0691-stickers-to-spell-word](https://github.com/singh-anupam/leetcode/tree/main/0691-stickers-to-spell-word/) | Hard |
@@ -90,6 +91,7 @@ Data Structure Problem
 | [0001-two-sum](https://github.com/singh-anupam/leetcode/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/singh-anupam/leetcode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0049-group-anagrams](https://github.com/singh-anupam/leetcode/tree/main/0049-group-anagrams/) | Medium |
+| [0380-insert-delete-getrandom-o1](https://github.com/singh-anupam/leetcode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/singh-anupam/leetcode/tree/main/0395-longest-substring-with-at-least-k-repeating-characters/) | Medium |
 | [0691-stickers-to-spell-word](https://github.com/singh-anupam/leetcode/tree/main/0691-stickers-to-spell-word/) | Hard |
 | [0767-reorganize-string](https://github.com/singh-anupam/leetcode/tree/main/0767-reorganize-string/) | Medium |
@@ -235,6 +237,7 @@ Data Structure Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/singh-anupam/leetcode/tree/main/0062-unique-paths/) | Medium |
+| [0380-insert-delete-getrandom-o1](https://github.com/singh-anupam/leetcode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -247,4 +250,12 @@ Data Structure Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/singh-anupam/leetcode/tree/main/0056-merge-intervals/) | Medium |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/singh-anupam/leetcode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+## Randomized
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/singh-anupam/leetcode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 <!---LeetCode Topics End-->
