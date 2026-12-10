@@ -33,6 +33,7 @@ Data Structure Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/singh-anupam/leetcode/tree/main/0011-container-with-most-water/) | Medium |
+| [0295-find-median-from-data-stream](https://github.com/singh-anupam/leetcode/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0948-bag-of-tokens](https://github.com/singh-anupam/leetcode/tree/main/0948-bag-of-tokens/) | Medium |
 | [1163-last-substring-in-lexicographical-order](https://github.com/singh-anupam/leetcode/tree/main/1163-last-substring-in-lexicographical-order/) | Hard |
 | [1616-split-two-strings-to-make-palindrome](https://github.com/singh-anupam/leetcode/tree/main/1616-split-two-strings-to-make-palindrome/) | Medium |
@@ -50,6 +51,7 @@ Data Structure Problem
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/singh-anupam/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/singh-anupam/leetcode/tree/main/0056-merge-intervals/) | Medium |
+| [0295-find-median-from-data-stream](https://github.com/singh-anupam/leetcode/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0767-reorganize-string](https://github.com/singh-anupam/leetcode/tree/main/0767-reorganize-string/) | Medium |
 | [0948-bag-of-tokens](https://github.com/singh-anupam/leetcode/tree/main/0948-bag-of-tokens/) | Medium |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/singh-anupam/leetcode/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
@@ -156,6 +158,7 @@ Data Structure Problem
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0295-find-median-from-data-stream](https://github.com/singh-anupam/leetcode/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0743-network-delay-time](https://github.com/singh-anupam/leetcode/tree/main/0743-network-delay-time/) | Medium |
 | [0767-reorganize-string](https://github.com/singh-anupam/leetcode/tree/main/0767-reorganize-string/) | Medium |
 ## Counting
@@ -259,6 +262,7 @@ Data Structure Problem
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0295-find-median-from-data-stream](https://github.com/singh-anupam/leetcode/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0380-insert-delete-getrandom-o1](https://github.com/singh-anupam/leetcode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/singh-anupam/leetcode/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1146-snapshot-array](https://github.com/singh-anupam/leetcode/tree/main/1146-snapshot-array/) | Medium |
@@ -270,4 +274,8 @@ Data Structure Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1146-snapshot-array](https://github.com/singh-anupam/leetcode/tree/main/1146-snapshot-array/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0295-find-median-from-data-stream](https://github.com/singh-anupam/leetcode/tree/main/0295-find-median-from-data-stream/) | Hard |
 <!---LeetCode Topics End-->
