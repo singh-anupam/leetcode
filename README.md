@@ -12,6 +12,7 @@ Data Structure Problem
 | [0049-group-anagrams](https://github.com/singh-anupam/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/singh-anupam/leetcode/tree/main/0056-merge-intervals/) | Medium |
 | [0216-combination-sum-iii](https://github.com/singh-anupam/leetcode/tree/main/0216-combination-sum-iii/) | Medium |
+| [0238-product-of-array-except-self](https://github.com/singh-anupam/leetcode/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/singh-anupam/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0380-insert-delete-getrandom-o1](https://github.com/singh-anupam/leetcode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0493-reverse-pairs](https://github.com/singh-anupam/leetcode/tree/main/0493-reverse-pairs/) | Hard |
@@ -300,4 +301,8 @@ Data Structure Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1115-print-foobar-alternately](https://github.com/singh-anupam/leetcode/tree/main/1115-print-foobar-alternately/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0238-product-of-array-except-self](https://github.com/singh-anupam/leetcode/tree/main/0238-product-of-array-except-self/) | Medium |
 <!---LeetCode Topics End-->
