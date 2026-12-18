@@ -14,6 +14,7 @@ Data Structure Problem
 | [0200-number-of-islands](https://github.com/singh-anupam/leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [0216-combination-sum-iii](https://github.com/singh-anupam/leetcode/tree/main/0216-combination-sum-iii/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/singh-anupam/leetcode/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0300-longest-increasing-subsequence](https://github.com/singh-anupam/leetcode/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/singh-anupam/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0380-insert-delete-getrandom-o1](https://github.com/singh-anupam/leetcode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0493-reverse-pairs](https://github.com/singh-anupam/leetcode/tree/main/0493-reverse-pairs/) | Hard |
@@ -76,6 +77,7 @@ Data Structure Problem
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/singh-anupam/leetcode/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0493-reverse-pairs](https://github.com/singh-anupam/leetcode/tree/main/0493-reverse-pairs/) | Hard |
 | [0875-koko-eating-bananas](https://github.com/singh-anupam/leetcode/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/singh-anupam/leetcode/tree/main/0981-time-based-key-value-store/) | Medium |
@@ -88,6 +90,7 @@ Data Structure Problem
 | [0062-unique-paths](https://github.com/singh-anupam/leetcode/tree/main/0062-unique-paths/) | Medium |
 | [0072-edit-distance](https://github.com/singh-anupam/leetcode/tree/main/0072-edit-distance/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/singh-anupam/leetcode/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
+| [0300-longest-increasing-subsequence](https://github.com/singh-anupam/leetcode/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/singh-anupam/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0691-stickers-to-spell-word](https://github.com/singh-anupam/leetcode/tree/main/0691-stickers-to-spell-word/) | Hard |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/singh-anupam/leetcode/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
@@ -313,4 +316,8 @@ Data Structure Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/singh-anupam/leetcode/tree/main/0200-number-of-islands/) | Medium |
+## Longest Increasing Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/singh-anupam/leetcode/tree/main/0300-longest-increasing-subsequence/) | Medium |
 <!---LeetCode Topics End-->
