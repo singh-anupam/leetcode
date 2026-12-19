@@ -29,6 +29,7 @@ Data Structure Problem
 | [1306-jump-game-iii](https://github.com/singh-anupam/leetcode/tree/main/1306-jump-game-iii/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/singh-anupam/leetcode/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [1833-maximum-ice-cream-bars](https://github.com/singh-anupam/leetcode/tree/main/1833-maximum-ice-cream-bars/) | Medium |
+| [1834-single-threaded-cpu](https://github.com/singh-anupam/leetcode/tree/main/1834-single-threaded-cpu/) | Medium |
 | [1986-minimum-number-of-work-sessions-to-finish-the-tasks](https://github.com/singh-anupam/leetcode/tree/main/1986-minimum-number-of-work-sessions-to-finish-the-tasks/) | Medium |
 | [2258-escape-the-spreading-fire](https://github.com/singh-anupam/leetcode/tree/main/2258-escape-the-spreading-fire/) | Hard |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/singh-anupam/leetcode/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
@@ -61,6 +62,7 @@ Data Structure Problem
 | [1235-maximum-profit-in-job-scheduling](https://github.com/singh-anupam/leetcode/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1679-max-number-of-k-sum-pairs](https://github.com/singh-anupam/leetcode/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [1833-maximum-ice-cream-bars](https://github.com/singh-anupam/leetcode/tree/main/1833-maximum-ice-cream-bars/) | Medium |
+| [1834-single-threaded-cpu](https://github.com/singh-anupam/leetcode/tree/main/1834-single-threaded-cpu/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -171,6 +173,7 @@ Data Structure Problem
 | [0295-find-median-from-data-stream](https://github.com/singh-anupam/leetcode/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0743-network-delay-time](https://github.com/singh-anupam/leetcode/tree/main/0743-network-delay-time/) | Medium |
 | [0767-reorganize-string](https://github.com/singh-anupam/leetcode/tree/main/0767-reorganize-string/) | Medium |
+| [1834-single-threaded-cpu](https://github.com/singh-anupam/leetcode/tree/main/1834-single-threaded-cpu/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
