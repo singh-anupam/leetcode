@@ -34,7 +34,6 @@ class StockPrice {
         int peek[] = max.peek();
         while(peek[1]!=map.get(peek[0])){
             max.poll();
-            max.offer(new int[]{peek[0],map.get(peek[0])});
             peek = max.peek();
         }
         
@@ -47,7 +46,6 @@ class StockPrice {
         int peek[] = min.peek();
         while(peek[1]!=map.get(peek[0])){
             min.poll();
-            min.offer(new int[]{peek[0],map.get(peek[0])});
             peek = min.peek();
         }
         
