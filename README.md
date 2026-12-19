@@ -112,6 +112,7 @@ Data Structure Problem
 | [0981-time-based-key-value-store](https://github.com/singh-anupam/leetcode/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1146-snapshot-array](https://github.com/singh-anupam/leetcode/tree/main/1146-snapshot-array/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/singh-anupam/leetcode/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
+| [2034-stock-price-fluctuation](https://github.com/singh-anupam/leetcode/tree/main/2034-stock-price-fluctuation/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -167,6 +168,7 @@ Data Structure Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0493-reverse-pairs](https://github.com/singh-anupam/leetcode/tree/main/0493-reverse-pairs/) | Hard |
+| [2034-stock-price-fluctuation](https://github.com/singh-anupam/leetcode/tree/main/2034-stock-price-fluctuation/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -174,6 +176,7 @@ Data Structure Problem
 | [0743-network-delay-time](https://github.com/singh-anupam/leetcode/tree/main/0743-network-delay-time/) | Medium |
 | [0767-reorganize-string](https://github.com/singh-anupam/leetcode/tree/main/0767-reorganize-string/) | Medium |
 | [1834-single-threaded-cpu](https://github.com/singh-anupam/leetcode/tree/main/1834-single-threaded-cpu/) | Medium |
+| [2034-stock-price-fluctuation](https://github.com/singh-anupam/leetcode/tree/main/2034-stock-price-fluctuation/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -287,6 +290,7 @@ Data Structure Problem
 | [0380-insert-delete-getrandom-o1](https://github.com/singh-anupam/leetcode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/singh-anupam/leetcode/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1146-snapshot-array](https://github.com/singh-anupam/leetcode/tree/main/1146-snapshot-array/) | Medium |
+| [2034-stock-price-fluctuation](https://github.com/singh-anupam/leetcode/tree/main/2034-stock-price-fluctuation/) | Medium |
 ## Randomized
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -299,6 +303,7 @@ Data Structure Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0295-find-median-from-data-stream](https://github.com/singh-anupam/leetcode/tree/main/0295-find-median-from-data-stream/) | Hard |
+| [2034-stock-price-fluctuation](https://github.com/singh-anupam/leetcode/tree/main/2034-stock-price-fluctuation/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
