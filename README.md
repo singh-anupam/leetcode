@@ -27,6 +27,7 @@ Data Structure Problem
 | [1146-snapshot-array](https://github.com/singh-anupam/leetcode/tree/main/1146-snapshot-array/) | Medium |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/singh-anupam/leetcode/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1306-jump-game-iii](https://github.com/singh-anupam/leetcode/tree/main/1306-jump-game-iii/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/singh-anupam/leetcode/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/singh-anupam/leetcode/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [1833-maximum-ice-cream-bars](https://github.com/singh-anupam/leetcode/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [1834-single-threaded-cpu](https://github.com/singh-anupam/leetcode/tree/main/1834-single-threaded-cpu/) | Medium |
@@ -85,6 +86,7 @@ Data Structure Problem
 | [0981-time-based-key-value-store](https://github.com/singh-anupam/leetcode/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1146-snapshot-array](https://github.com/singh-anupam/leetcode/tree/main/1146-snapshot-array/) | Medium |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/singh-anupam/leetcode/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
+| [1631-path-with-minimum-effort](https://github.com/singh-anupam/leetcode/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2258-escape-the-spreading-fire](https://github.com/singh-anupam/leetcode/tree/main/2258-escape-the-spreading-fire/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -142,6 +144,7 @@ Data Structure Problem
 | [0743-network-delay-time](https://github.com/singh-anupam/leetcode/tree/main/0743-network-delay-time/) | Medium |
 | [0864-shortest-path-to-get-all-keys](https://github.com/singh-anupam/leetcode/tree/main/0864-shortest-path-to-get-all-keys/) | Hard |
 | [1306-jump-game-iii](https://github.com/singh-anupam/leetcode/tree/main/1306-jump-game-iii/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/singh-anupam/leetcode/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2258-escape-the-spreading-fire](https://github.com/singh-anupam/leetcode/tree/main/2258-escape-the-spreading-fire/) | Hard |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/singh-anupam/leetcode/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 ## Matrix
@@ -150,6 +153,7 @@ Data Structure Problem
 | [0200-number-of-islands](https://github.com/singh-anupam/leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/singh-anupam/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0864-shortest-path-to-get-all-keys](https://github.com/singh-anupam/leetcode/tree/main/0864-shortest-path-to-get-all-keys/) | Hard |
+| [1631-path-with-minimum-effort](https://github.com/singh-anupam/leetcode/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2258-escape-the-spreading-fire](https://github.com/singh-anupam/leetcode/tree/main/2258-escape-the-spreading-fire/) | Hard |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/singh-anupam/leetcode/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 ## Binary Indexed Tree
@@ -175,6 +179,7 @@ Data Structure Problem
 | [0295-find-median-from-data-stream](https://github.com/singh-anupam/leetcode/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0743-network-delay-time](https://github.com/singh-anupam/leetcode/tree/main/0743-network-delay-time/) | Medium |
 | [0767-reorganize-string](https://github.com/singh-anupam/leetcode/tree/main/0767-reorganize-string/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/singh-anupam/leetcode/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1834-single-threaded-cpu](https://github.com/singh-anupam/leetcode/tree/main/1834-single-threaded-cpu/) | Medium |
 | [2034-stock-price-fluctuation](https://github.com/singh-anupam/leetcode/tree/main/2034-stock-price-fluctuation/) | Medium |
 ## Counting
@@ -193,6 +198,7 @@ Data Structure Problem
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/singh-anupam/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0743-network-delay-time](https://github.com/singh-anupam/leetcode/tree/main/0743-network-delay-time/) | Medium |
 | [1306-jump-game-iii](https://github.com/singh-anupam/leetcode/tree/main/1306-jump-game-iii/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/singh-anupam/leetcode/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/singh-anupam/leetcode/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 ## Tree
 | Problem Name | Difficulty |
@@ -324,8 +330,13 @@ Data Structure Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/singh-anupam/leetcode/tree/main/0200-number-of-islands/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/singh-anupam/leetcode/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/singh-anupam/leetcode/tree/main/0300-longest-increasing-subsequence/) | Medium |
+## Dijkstra's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1631-path-with-minimum-effort](https://github.com/singh-anupam/leetcode/tree/main/1631-path-with-minimum-effort/) | Medium |
 <!---LeetCode Topics End-->
